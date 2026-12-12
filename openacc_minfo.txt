@@ -1,0 +1,11 @@
+blur:
+      7, Generating copyin(in[:n]) [if not already present]
+         Generating copyout(out[:n]) [if not already present]
+         Generating copyin(k[:81]) [if not already present]
+      8, Generating present(k[:],out[:],in[:])
+         Generating implicit firstprivate(N,H,i,W)
+         Generating NVIDIA GPU code
+         10,   /* blockIdx.x threadIdx.x collapsed */
+             #pragma acc loop gang, vector(128) collapse(3) /* blockIdx.x threadIdx.x */
+         13, #pragma acc loop seq
+         15, #pragma acc loop seq
